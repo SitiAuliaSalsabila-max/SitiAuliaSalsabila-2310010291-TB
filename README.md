@@ -1,2 +1,2 @@
-# SitiAuliaSalsabila-2310010291-TB
- AplikasiPenjualanBuku
+# AplikasiPenjualanBuku
+Siti Aulia Salsabial-2310010291-TB
